@@ -34,4 +34,4 @@
 ### IsNormalized()
 ### IsFinite()
 ### GetHashCode()
-### Equals(object obj)
+### Equals(obj)
