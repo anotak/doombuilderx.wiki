@@ -1,4 +1,4 @@
-## Properties
+# Properties
 ### selected
 ### start
 ### end
@@ -9,7 +9,7 @@
 ### arg2
 ### arg3
 ### arg4
-## Methods
+# Methods
 ### IsDisposed()
 ### GetIndex()
 ### IsFlagSet(flagname)
