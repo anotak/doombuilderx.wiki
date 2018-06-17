@@ -1,6 +1,6 @@
 # Static Methods
-### GetTextureExists(name)
-### GetFlatExists(name)
+### DoesTextureExist(name)
+### DoesFlatExist(name)
 ### GetTextureNames()
 ### GetFlatNames()
 
