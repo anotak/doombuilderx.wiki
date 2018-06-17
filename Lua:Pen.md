@@ -1,9 +1,9 @@
-## Properties
+# Properties
 ### position
 ### angle
 ### snaptogrid
 ### stitchrange
-## Methods
+# Methods
 ### Pen FromClick()
 ### Pen FromClick(snaptogrid)
 ### Pen FromClick(snaptogrid,snaptonearest)
