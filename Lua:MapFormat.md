@@ -1,3 +1,4 @@
+# Static Methods
 ### GetMaxSidedefs()
 ### GetVertexDecimals()
 ### GetMinLineLength()
