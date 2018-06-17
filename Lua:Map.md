@@ -1,3 +1,4 @@
+# Static Methods
 ### GetSectors()
 ### GetVertices()
 ### GetLinedefs()
