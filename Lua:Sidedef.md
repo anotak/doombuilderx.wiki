@@ -11,5 +11,6 @@
 ### SetUDMFField(key,value)
 ### IsFront()
 ### GetAngle()
+### GetOther()
 ### GetSector()
 ### GetLinedef()
