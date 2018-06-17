@@ -1,4 +1,4 @@
-## Properties
+# Properties
 ### selected
 ### floorheight
 ### ceilheight
@@ -7,7 +7,7 @@
 ### effect
 ### tag
 ### brightness
-## Methods
+# Methods
 ### IsDisposed()
 ### GetIndex()
 ### GetUDMFField(key)
