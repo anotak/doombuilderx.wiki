@@ -1,0 +1,17 @@
+## Properties
+### selected
+### floorheight
+### ceilheight
+### floortex
+### ceiltex
+### effect
+### tag
+### brightness
+## Methods
+### IsDisposed()
+### GetIndex()
+### GetUDMFField(key)
+### SetUDMFField(key,value)
+### GetSidedefs()
+### Intersect(p)
+### ToString()
