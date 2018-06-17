@@ -1,0 +1,5 @@
+### LogLine(line)
+### DebugLogLine(line)
+### GetMouseMapPosition()
+### GetMouseMapPosition(snaptogrid)
+### GetMouseMapPosition(snaptogrid,snaptonearest)
