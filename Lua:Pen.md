@@ -3,12 +3,13 @@
 ### angle
 ### snaptogrid
 ### stitchrange
+# Static Methods
+### FromClick()
+### FromClick(snaptogrid)
+### FromClick(snaptogrid,snaptonearest)
+### From(x,y)
+### From(v)
 # Methods
-### Pen FromClick()
-### Pen FromClick(snaptogrid)
-### Pen FromClick(snaptogrid,snaptonearest)
-### Pen From(x,y)
-### Pen From(v)
 ### MoveForward(distance)
 ### MoveDiagonal(dx,dy)
 ### MoveDiagonal(v)
