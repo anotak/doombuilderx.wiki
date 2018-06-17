@@ -16,6 +16,7 @@
 ### DistanceSq(a,b)
 ### Distance(a,b)
 ### ManhattanDistance(a,b)
+see [the wikipedia article on manhattan distance](https://en.wikipedia.org/wiki/Manhattan_distance)
 # Methods
 ### WithX(nx)
 ### WithY(ny)
@@ -25,6 +26,7 @@
 ### GetLength()
 ### GetLengthSq()
 ### GetManhattanLength()
+see [the wikipedia article on manhattan distance](https://en.wikipedia.org/wiki/Manhattan_distance)
 ### GetNormal()
 ### GetScaled(s)
 ### ToString()
