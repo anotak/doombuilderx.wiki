@@ -1,0 +1,15 @@
+# Properties
+### offsetx
+### offsety
+### uppertex
+### midtex
+### lowertex
+# Methods
+### GetIndex()
+### IsDisposed()
+### GetUDMFField(key)
+### SetUDMFField(key,value)
+### IsFront()
+### GetAngle()
+### GetSector()
+### GetLinedef()
