@@ -1,3 +1,4 @@
+see [the doomwiki article on Sector](https://doomwiki.org/wiki/Sector)
 # Properties
 ### selected
 is the sector selected? true/false. **note that setting this true/false does not select/deselect the sector's linedefs!**
