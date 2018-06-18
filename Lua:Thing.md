@@ -5,7 +5,8 @@ is the thing selected? true/false
 ### position
 a [[Vector2D|Lua:Vector2D]]
 ### type
-integer number, the editor number determining what class this Thing is (ex. Shotgunner, Imp, Box of Shells, etc)
+integer number, the editor number determining what class this Thing is (ex. Shotgunner, Imp, Box of Shells, etc).
+
 see [the doomwiki article on thing types](https://doomwiki.org/wiki/Thing_types) and [thing types by number](https://doomwiki.org/wiki/Thing_types_by_number)
 ### tag
 integer number, tag. this only works on map formats that support it, such as UDMF or Hexen based formats
