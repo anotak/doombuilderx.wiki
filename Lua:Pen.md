@@ -35,7 +35,8 @@ p.MoveForward(32)
 p.DrawVertex()
 
 -- most importantly, we have to do this, to draw anything
-p.FinishPlacingVertices()```
+p.FinishPlacingVertices()
+```
 
 # Properties
 ### position
