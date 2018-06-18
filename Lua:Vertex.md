@@ -2,7 +2,6 @@
 ### selected
 ### position
 # Methods
-### LuaVertex(v)
 ### GetIndex()
 ### IsDisposed()
 ### GetUDMFField(key)
