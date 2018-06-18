@@ -1,13 +1,23 @@
 # Static Methods
 ### GetSectors()
+returns all the [[sectors|Lua:Sector]] on the map in a 1-indexed table
 ### GetVertices()
+returns all the [[vertices|Lua:Vertex]] on the map in a 1-indexed table
 ### GetLinedefs()
+returns all the [[linedefs|Lua:Linedef]] on the map in a 1-indexed table
 ### GetSidedefs()
+returns all the [[sidedefs|Lua:Sidedef]] on the map in a 1-indexed table
 ### GetThings()
+returns all the [[things|Lua:Thing]] on the map in a 1-indexed table
 ### GetSelectedSectors()
+returns all the selected [[sectors|Lua:Sector]] on the map in a 1-indexed table
 ### GetSelectedVertices()
+returns all the selected [[vertices|Lua:Vertex]] on the map in a 1-indexed table
 ### GetSelectedLinedefs()
+returns all the selected [[linedefs|Lua:Linedef]] on the map in a 1-indexed table
+note that since sidedefs can't be selected, the way to get the selected ones is through here
 ### GetSelectedThings()
+returns all the selected [[things|Lua:Thing]] on the map in a 1-indexed table
 ### StitchGeometry()
 ### NearestSector(pos)
 ### DetermineSector(pos)
@@ -18,9 +28,12 @@
 ### NearestThing(pos)
 ### SnapAllToAccuracy()
 ### GetNewTag()
+returns a tag number like the "New Tag" button in the Linedef / Sector edit windows
 ### RemoveUnusedVertices()
+deletes all vertices with no linedefs
 ### DeselectAll()
 ### DeselectThings()
 ### DeselectGeometry()
-### LuaThing InsertThing(pos)
-### LuaThing InsertThing(x, y)
+deselects vertices, linedefs, and sectors
+### InsertThing(pos)
+### InsertThing(x, y)
