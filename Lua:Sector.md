@@ -1,6 +1,6 @@
 # Properties
 ### selected
-is the sector selected? true/false. **note that setting this true does not select the sector's linedefs!**
+is the sector selected? true/false. **note that setting this true/false does not select/deselect the sector's linedefs!**
 ### floorheight
 ### ceilheight
 ### floortex
