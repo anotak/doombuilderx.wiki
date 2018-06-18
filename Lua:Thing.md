@@ -1,8 +1,14 @@
+see [the doomwiki article on Thing](https://doomwiki.org/wiki/Thing)
 # Properties
 ### selected
+is the thing selected? true/false
 ### position
+a [[Vector2D|Lua:Vector2D]]
 ### type
+integer number, the editor number determining what class this Thing is (ex. Shotgunner, Imp, Box of Shells, etc)
 ### tag
+integer number, tag. this only works on map formats that support it, such as UDMF or Hexen based formats
+[the doomwiki article on tags](https://doomwiki.org/wiki/Tag)
 ### action
 ### arg0
 ### arg1
