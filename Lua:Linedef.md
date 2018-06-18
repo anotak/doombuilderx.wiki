@@ -50,7 +50,7 @@ gets the back [[sidedef|Lua:Sidedef]]
 ### DistanceTo(p, bounded)
 ### LuaVector2D GetNormal()
 ### SideOfLine(position)
-`position` is a [[Vector2d:LuaVector2D]]
+`position` is a [[Vector2d|Lua:Vector2D]]
 tests on which side of the line the given coordinates are
 returns < 0 for front (right) side, > 0 for back (left) side and 0 if on the line
 ### Split(v)
