@@ -24,7 +24,9 @@ returns true if the linedef has been deleted or disposed
 ### GetIndex()
 ### IsFlagSet(flagname)
 ### SetFlag(flagname,  value)
+value must be true/false
 ### ClearFlags()
+sets all flags to false
 ### GetUDMFField(key)
 ### SetUDMFField(key, value)
 ### GetFront()
@@ -32,17 +34,27 @@ gets the front [[sidedef|Lua:Sidedef]]
 ### GetBack()
 gets the back [[sidedef|Lua:Sidedef]]
 ### GetLength()
+gets the length. if you are comparing lengths and don't need specific values, `GetLengthSq()` may be faster, though Doom Builder caches the results.
 ### GetLengthInv()
 ### GetLengthSq()
+length squared.
 ### GetLengthSqInv()
 ### GetAngle()
+returns the angle of the line in radians
 ### GetAngleDegrees()
-### FlipVertices()
-### FlipSidedefs()
+returns the angle of the line in degrees
 ### Flip()
+flips vertices and sidedefs. the same as the "flip" button that is bound to the "f" key by default.
+### FlipVertices()
+flips only vertices. you may want Flip() instead.
+### FlipSidedefs()
+flips only sidedefs. you may want Flip() instead.
 ### GetSidePoint(front)
+This returns a [[Vector2D|Lua:Vector2D]] point for testing on one side. `front` should be true or false.
 ### GetCenterPoint()
+returns a [[Vector2D|Lua:Vector2D]] at the center of the line
 ### GetGridIntersections()
+returns a table of [[Vector2Ds|Lua:Vector2D]] at grid intersections
 ### NearestOnLine(pos)
 ### SafeDistanceToSq(p, bounded)
 ### SafeDistanceTo(p, bounded)
