@@ -41,6 +41,10 @@ gets the back [[sidedef|Lua:Sidedef]]
 ### LuaVector2D GetNormal()
 ### SideOfLine(p)
 ### Split(v)
-splits at [[vertex|Lua:Vertex]] v. if v isn't specified, splits at the middle of the line instead
+Splits at [[vertex|Lua:Vertex]] v. if v isn't specified, splits at the middle of the line instead. Returns splitting vertex, and the two resulting lines.
+
+example:
+``split_vertex, line_a, line_b = some_linedef.Split()``
+
 ### GetOverlappingLinedefs()
 ### ToString()
