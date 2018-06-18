@@ -1,6 +1,9 @@
 Welcome to the Doom Builder X wiki!
 
-## Lua Plugin API
+# Lua Plugin API
+Lua scripts are written in the Lua 5.2 language. so you may be interested in the [lua-users wiki](http://lua-users.org/) or the [lua reference manual](http://www.lua.org/manual/5.2/). technically, since the plugin is implemented with MoonSharp, there may be [some minor differences from standard Lua 5.2](http://www.moonsharp.org/moonluadifferences.html).
+
+### classes:
 [[Data|Lua:Data]] - texture-related stuff mainly
 
 [[Linedef|Lua:Linedef]]
