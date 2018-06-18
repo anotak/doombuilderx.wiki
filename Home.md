@@ -12,7 +12,7 @@ Lua scripts are written in the Lua 5.2 language. so you may be interested in the
 
 [[MapFormat|Lua:MapFormat]] - retrieving stuff like map format limits
 
-[[Pen|Lua:Pen]] - for drawing new linedefs/sectors/vertices on the map, using all the fancy merging/stitching stuff doom builder provides.
+[[Pen|Lua:Pen]] - for drawing new linedefs/sectors/vertices on the map, using all the fancy geometry merging/stitching stuff doom builder provides.
 
 [[Sector|Lua:Sector]]
 
