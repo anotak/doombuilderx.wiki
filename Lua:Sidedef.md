@@ -1,3 +1,4 @@
+see [the doomwiki article on Sidedef](https://doomwiki.org/wiki/Sidedef)
 # Properties
 ### offsetx
 ### offsety
