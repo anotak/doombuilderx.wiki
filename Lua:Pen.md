@@ -1,42 +1,7 @@
 # Overview
 the Pen class is how you draw new geometry onto the level similar to how the user does. you need to call `FinishPlacingVertices()` when you are done to actually create the geometry and merge it with the level.
 note: lines drawn clockwise will default to their lines facing inward, whereas counterclockwise are outward. occasionally  complex shapes can confuse doom builder's geometry algorithms, so i recommend drawing new shapes in the void as clockwise.
-
-example to draw a 32 x 32 square:
-```lua
-
--- let's draw a little simple 32x32 square
-
--- first we need to get some pen
-p = Pen.FromClick()
--- let's turn off snap to grid after the fact, even though our initial first position in the FromClick was snapped
-p.snaptogrid = false
--- draw our first vertex
-p.DrawVertex()
-
-p.MoveForward(32)
--- finish up the first side
-p.DrawVertex()
-
--- now to do the 2nd side
-p.TurnRight()
-p.MoveForward(32)
-p.DrawVertex()
-
--- 3rd
-p.TurnRight()
-p.MoveForward(32)
-p.DrawVertex()
-
--- and 4th!
--- we can also turn with an angle in radians
-p.TurnRight(math.pi/2)
-p.MoveForward(32)
-p.DrawVertex()
-
--- most importantly, we have to do this, to draw anything
-p.FinishPlacingVertices()
-```
+see the example at the end.
 
 # Properties
 ### position
@@ -81,3 +46,41 @@ return to our first vertex
 ### DrawVertexAt(newVec,snaptonearest,snaptogrid)
 ### FinishPlacingVertices()
 you MUST call this for new geometry to be placed
+
+# Example
+
+example to draw a 32 x 32 square:
+```lua
+
+-- let's draw a little simple 32x32 square
+
+-- first we need to get some pen
+p = Pen.FromClick()
+-- let's turn off snap to grid after the fact, even though our initial first position in the FromClick was snapped
+p.snaptogrid = false
+-- draw our first vertex
+p.DrawVertex()
+
+p.MoveForward(32)
+-- finish up the first side
+p.DrawVertex()
+
+-- now to do the 2nd side
+p.TurnRight()
+p.MoveForward(32)
+p.DrawVertex()
+
+-- 3rd
+p.TurnRight()
+p.MoveForward(32)
+p.DrawVertex()
+
+-- and 4th!
+-- we can also turn with an angle in radians
+p.TurnRight(math.pi/2)
+p.MoveForward(32)
+p.DrawVertex()
+
+-- most importantly, we have to do this, to draw anything
+p.FinishPlacingVertices()
+```
