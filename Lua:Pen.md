@@ -32,9 +32,7 @@ turns angle 90 degrees to the left
 ### TurnRight(radians)
 ### TurnLeft(radians)
 ### TurnRightDegrees(degrees)
-**warning! this is bugged in alpha 1 to be in the wrong direction, will be fixed soon, sorry**
 ### TurnLeftDegrees(degrees)
-**warning! this is bugged in alpha 1 to be in the wrong direction, will be fixed soon, sorry**
 ### SetAngleDegrees(degrees)
 ### MoveToFirst()
 return to our first vertex
