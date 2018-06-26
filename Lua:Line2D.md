@@ -1,4 +1,6 @@
-This is for just dealing with math / storing line segments, if you want the actual linedef objects on the map, see [[Linedef|Lua:Linedef]]
+This is for just dealing with math / storing line segments, if you want the actual linedef objects on the map, see [[Linedef|Lua:Linedef]].
+
+Made up of 2 [[Vector2Ds|Lua:Vector2D]]
 # Static Methods
 ### From(x1,y1,x2,y2)
 ### From(v)
