@@ -3,13 +3,13 @@ This is for just dealing with math / storing line segments, if you want the actu
 Made up of 2 [[Vector2Ds|Lua:Vector2D]]
 # Static Methods
 ### From(x1,y1,x2,y2)
-### From(v)
 ### From(v,x2,y2)
 ### From(x1,y1,v)
 ### From(v1,v2)
 ### From(linedef)
 ### From(sidedef)
-these From() functions make a new Line2D from some other form of data
+### From(v)
+these From() functions make a new Line2D from some other form of data.
 ### GetIntersectionPoint(a,b)
 
 # Methods
