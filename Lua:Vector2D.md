@@ -1,6 +1,7 @@
 # Properties
 ### x
 ### y
+note x/y are readonly (thinking out loud: should I change them to .GetX() / .GetY() for that reason?)
 # Static Methods
 ### From(a)
 ### From(x,y)
@@ -34,5 +35,6 @@ see [the wikipedia article on manhattan distance](https://en.wikipedia.org/wiki/
 ### GetInvTransformed(invoffsetx,invoffsety,invscalex,invscaley)
 ### GetRotated(theta)
 ### IsFinite()
+IsFinite() returns false if either coordinate is positive/negative infinity or [NaN](https://en.wikipedia.org/wiki/NaN). If you try to use move [[vertices|Lua:Vertex]] or [[things|Lua:Thing]] to non-finite positions, you will get a script error, so it may be useful to check that this returns true on your Vector2Ds if you are doing division or checking for [[line|Lua:Line2D]] intersections.
 ### GetHashCode()
 ### Equals(vec)
