@@ -1,7 +1,8 @@
 # Properties
 ### x
 ### y
-note x/y are readonly (thinking out loud: should I change them to .GetX() / .GetY() for that reason?)
+note x/y are readonly because of weird internal technical reasons. (thinking out loud: should I change them to .GetX() / .GetY() for that reason?)
+if you want to change them, see .WithX() / .WithY()
 # Static Methods
 ### From(a)
 ### From(x,y)
@@ -20,6 +21,9 @@ note x/y are readonly (thinking out loud: should I change them to .GetX() / .Get
 see [the wikipedia article on manhattan distance](https://en.wikipedia.org/wiki/Manhattan_distance)
 # Methods
 ### WithX(nx)
+returns a new vector with a given X and the original Y. so if you want to change `some_vector`'s x to 5, you can do
+`some_vector = some_vector.WithX(5)`
+for example
 ### WithY(ny)
 ### GetPerpendicular()
 ### GetSign()
