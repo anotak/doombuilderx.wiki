@@ -8,6 +8,8 @@ Lua scripts are written in the Lua 5.2 language. so you may be interested in the
 
 [[Linedef|Lua:Linedef]]
 
+[[Line2D|Lua:Line2D]] - for dealing with just line segments, the geometric shape, not the linedefs on the map
+
 [[Map|Lua:Map]]
 
 [[MapFormat|Lua:MapFormat]] - retrieving stuff like map format limits
