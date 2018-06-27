@@ -1,4 +1,10 @@
 # Properties
+This is useful for doing Math on 2D vectors of X & Y. One of the more helpful aspects is that you can do math on them as if they were numbers, for example:
+```lua
+a = Vector2D.From(2,3)
+b = Vector2D.From(1,4)
+c = a + b -- c ends up being equal to (3,7)
+```
 ### x
 ### y
 note x/y are readonly because of weird internal technical reasons. (thinking out loud: should I change them to .GetX() / .GetY() for that reason?)
