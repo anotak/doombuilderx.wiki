@@ -11,7 +11,7 @@ if we call MoveForward or MoveDiagonal, what is our angle. stored in radians.
 ### snaptogrid
 if `true`, snap new vertices to the grid
 ### stitchrange
-how far away to merge with existing geometry when placing vertices. measured in map units **squared**. default is 20. i do not recommend you go lower or you might make bad geometry. higher can be useful.
+how far away to merge with existing geometry when placing vertices. default is 20.
 # Static Methods
 ### FromClick(snaptogrid, snaptonearest)
 returns a new Pen!
