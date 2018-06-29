@@ -25,6 +25,11 @@ integer number, tag
 ### IsDisposed()
 returns true if the linedef has been deleted or disposed
 ### GetIndex()
+gets the editor index of the map element.
+
+note: this value you will be 0-indexed, like the map format, whereas the tables in Lua start at 1.
+
+note 2: this number can change any time you add or remove map elements. sometimes elements are added at the beginning  or middle instead of the end. the manner in which it changes is unpredictable and subject to change between doom builder versions.
 ### IsFlagSet(flagname)
 ### SetFlag(flagname,  value)
 value must be true/false
@@ -63,7 +68,8 @@ returns a table of [[Vector2Ds|Lua:Vector2D]] at grid intersections
 ### SafeDistanceTo(p, bounded)
 ### DistanceToSq(p, bounded)
 ### DistanceTo(p, bounded)
-### LuaVector2D GetNormal()
+### GetNormal()
+returns a unit-length [[Vector2d|Lua:Vector2D]] aimed in the direction of the front sidedef (perpendicular to the line)
 ### SideOfLine(position)
 `position` is a [[Vector2d|Lua:Vector2D]]
 
