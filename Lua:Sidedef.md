@@ -10,6 +10,11 @@ the name of the middle texture. the empty/blank texture is "-". see also [[Data|
 the name of the lower texture. the empty/blank texture is "-". see also [[Data|Lua:Data]]
 # Methods
 ### GetIndex()
+gets the editor index of the map element.
+
+note: this value you will be 0-indexed, like the map format, whereas the tables in Lua start at 1.
+
+note 2: this number can change any time you add or remove map elements. sometimes elements are added at the beginning  or middle instead of the end. the manner in which it changes is unpredictable and subject to change between doom builder versions.
 ### IsDisposed()
 ### GetUDMFField(key)
 ### SetUDMFField(key,value)
