@@ -43,7 +43,7 @@ return to our first vertex
 ### DrawVertexAt(newVec,snaptonearest)
 ### DrawVertexAt(newVec,snaptonearest,snaptogrid)
 ### FinishPlacingVertices()
-you MUST call this for new geometry to be placed
+you MUST call this for new geometry to be placed. note that this deselects all geometry.
 
 # Example
 
