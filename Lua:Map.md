@@ -18,6 +18,18 @@ returns all the selected [[linedefs|Lua:Linedef]] on the map in a 1-indexed tabl
 note that since sidedefs can't be selected, the way to get the selected ones is through here
 ### GetSelectedThings()
 returns all the selected [[things|Lua:Thing]] on the map in a 1-indexed table
+### GetMarkedSectors()
+returns all the [[marked|Lua:Mark]] [[sectors|Lua:Sector]] on the map in a 1-indexed table
+### GetMarkedVertices()
+returns all the [[marked|Lua:Mark]] [[vertices|Lua:Vertex]] on the map in a 1-indexed table
+### GetMarkedLinedefs()
+returns all the [[marked|Lua:Mark]] [[linedefs|Lua:Linedef]] on the map in a 1-indexed table
+### GetMarkedThings()
+returns all the [[marked|Lua:Mark]] [[things|Lua:Thing]] on the map in a 1-indexed table
+### JoinSectors(table)
+takes a table of sectors and combines into 1 sector, returning that sector
+### MergeSectors(table)
+takes a table of sectors and combines into 1 sector, returning that sector. merge also removes 2sided lines in between the sectors.
 ### StitchGeometry()
 ### NearestSector(pos)
 ### DetermineSector(pos)
