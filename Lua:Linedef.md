@@ -31,8 +31,22 @@ note: the value returned will be 0-indexed, like the map format, whereas the tab
 
 note 2: this number can change any time you add or remove map elements. sometimes elements are added at the beginning  or middle instead of the end. the manner in which it changes is unpredictable and subject to change between doom builder versions.
 ### IsFlagSet(flagname)
+Returns true/false, see below for explanation of flagnames.
 ### SetFlag(flagname,  value)
-value must be true/false
+flagname is a string, val is true/false.
+
+flagnames are not hardcoded, but depend on game configuration. For standard Doom/Boom mapping, the full list of flags can be found in Configurations/Includes/Doom_misc.cfg:
+
+    "1":   Impassable
+    "2":   Block Monster
+    "4":   Double Sided
+    "8":   Upper Unpegged
+    "16":  Lower Unpegged
+    "32":  Secret
+    "64":  Block Sound
+    "128": Hidden
+    "256": Shown
+
 ### ClearFlags()
 sets all flags to false
 ### GetUDMFField(key)
