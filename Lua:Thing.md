@@ -27,7 +27,24 @@ note: the value returned will be 0-indexed, like the map format, whereas the tab
 
 note 2: this number can change any time you add or remove map elements. sometimes elements are added at the beginning  or middle instead of the end. the manner in which it changes is unpredictable and subject to change between doom builder versions.
 ### IsFlagSet(flagname)
+Returns true/false, see below for explanation of flagnames.
 ### SetFlag(flagname,val)
+flagname is a string (see below), val is true/false.
+
+flagnames are not hardcoded, but depend on game configuration. For standard Doom/Boom mapping, the full list of flags can be found in Configurations/Includes/Doom_misc.cfg:
+
+    "1":  actor appears on skill 1 & 2
+    "2":  actor appears on skill 3
+    "4":  actor appears on skill 4 & 5
+    "8":  actor is set to deaf/ambush
+    "16": actor only appears in multiplayer
+
+An example for creating an imp and setting it to ambush:
+
+    newThing  = Map.InsertThing(x, y)
+    newThing.type = 3001
+    newThing.SetFlag("8", true)
+
 ### ClearFlags()
 ### GetUDMFField(key)
 ### SetUDMFField(key,value)
