@@ -29,7 +29,7 @@ note 2: this number can change any time you add or remove map elements. sometime
 ### IsFlagSet(flagname)
 Returns true/false, see below for explanation of flagnames.
 ### SetFlag(flagname,val)
-flagname is a string (see below), val is true/false.
+flagname is a string, val is true/false.
 
 flagnames are not hardcoded, but depend on game configuration. For standard Doom/Boom mapping, the full list of flags can be found in Configurations/Includes/Doom_misc.cfg:
 
@@ -41,7 +41,7 @@ flagnames are not hardcoded, but depend on game configuration. For standard Doom
 
 An example for creating an imp and setting it to ambush:
 
-    newThing  = Map.InsertThing(x, y)
+    newThing = Map.InsertThing(x, y)
     newThing.type = 3001
     newThing.SetFlag("8", true)
 
